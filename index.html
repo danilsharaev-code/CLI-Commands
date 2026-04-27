@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CLI Commands — Документация</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Sidebar Navigation -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <h1 class="sidebar-title">CLI Commands</h1>
+    </div>
+    <nav class="sidebar-nav">
+      <ul class="nav-list">
+        <li><a href="#introduction" class="nav-link active">Введение</a></li>
+        <li><a href="#slash-commands" class="nav-link">Слеш-команды (/)</a></li>
+        <li class="nav-subgroup">
+          <a href="#slash-commands" class="nav-link sub"><span class="sub-arrow">›</span>Основные команды</a>
+          <ul class="nav-sublist">
+            <li><a href="#about" class="nav-link">/about</a></li>
+            <li><a href="#agents" class="nav-link">/agents</a></li>
+            <li><a href="#auth" class="nav-link">/auth</a></li>
+            <li><a href="#bug" class="nav-link">/bug</a></li>
+            <li><a href="#chat" class="nav-link">/chat</a></li>
+            <li><a href="#clear" class="nav-link">/clear</a></li>
+            <li><a href="#commands" class="nav-link">/commands</a></li>
+            <li><a href="#compress" class="nav-link">/compress</a></li>
+            <li><a href="#copy" class="nav-link">/copy</a></li>
+            <li><a href="#directory" class="nav-link">/directory</a></li>
+            <li><a href="#docs" class="nav-link">/docs</a></li>
+            <li><a href="#editor" class="nav-link">/editor</a></li>
+            <li><a href="#extensions" class="nav-link">/extensions</a></li>
+            <li><a href="#help" class="nav-link">/help</a></li>
+            <li><a href="#hooks" class="nav-link">/hooks</a></li>
+            <li><a href="#ide" class="nav-link">/ide</a></li>
+            <li><a href="#init" class="nav-link">/init</a></li>
+            <li><a href="#mcp" class="nav-link">/mcp</a></li>
+            <li><a href="#memory" class="nav-link">/memory</a></li>
+            <li><a href="#model" class="nav-link">/model</a></li>
+            <li><a href="#permissions" class="nav-link">/permissions</a></li>
+            <li><a href="#plan" class="nav-link">/plan</a></li>
+            <li><a href="#policies" class="nav-link">/policies</a></li>
+            <li><a href="#privacy" class="nav-link">/privacy</a></li>
+            <li><a href="#quit" class="nav-link">/quit</a></li>
+            <li><a href="#restore" class="nav-link">/restore</a></li>
+            <li><a href="#rewind" class="nav-link">/rewind</a></li>
+            <li><a href="#resume" class="nav-link">/resume</a></li>
+            <li><a href="#settings" class="nav-link">/settings</a></li>
+            <li><a href="#shells" class="nav-link">/shells</a></li>
+            <li><a href="#setup-github" class="nav-link">/setup-github</a></li>
+            <li><a href="#skills" class="nav-link">/skills</a></li>
+            <li><a href="#stats" class="nav-link">/stats</a></li>
+            <li><a href="#terminal-setup" class="nav-link">/terminal-setup</a></li>
+            <li><a href="#theme" class="nav-link">/theme</a></li>
+            <li><a href="#tools" class="nav-link">/tools</a></li>
+            <li><a href="#upgrade" class="nav-link">/upgrade</a></li>
+            <li><a href="#vim" class="nav-link">/vim</a></li>
+          </ul>
+        </li>
+        <li><a href="#input-shortcuts" class="nav-link">Горячие клавиши</a></li>
+        <li><a href="#at-commands" class="nav-link">Ат-команды (@)</a></li>
+        <li><a href="#shell-commands" class="nav-link">Шел-команды (!)</a></li>
+      </ul>
+    </nav>
+    <button class="sidebar-toggle" id="sidebarToggle" aria-label="Открыть меню">☰</button>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content" id="mainContent">
+    <!-- Search Bar -->
+    <div class="search-bar" id="searchBar">
+      <input type="text" class="search-input" id="searchInput" placeholder="Поиск команд...">
+      <span class="search-icon">🔍</span>
+    </div>
+
+    <div class="content-wrapper">
+      <!-- Introduction -->
+      <section id="introduction" class="section">
+        <h1>CLI Commands</h1>
+        <p class="section-intro">Gemini CLI поддерживает множество встроенных команд для управления сессией, настройки интерфейса и контроля поведения. Эти команды начинаются с косой черты (<code>/</code>), символа <code>@</code> или восклицательного знака (<code>!</code>).</p>
+      </section>
+
+      <!-- Slash Commands -->
+      <section id="slash-commands" class="section">
+        <h2>Слеш-команды (<code>/</code>)</h2>
+        <p>Команды с префиксом <code>/</code> обеспечивают мета-управление самим CLI.</p>
+      </section>
+
+      <section id="about" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/about</code>
+            <button class="copy-btn" data-command="/about" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Показывает информацию о версии. Поделитесь этой информацией при сообщении об ошибках.</p>
+        </div>
+      </section>
+
+      <section id="agents" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/agents</code>
+            <button class="copy-btn" data-command="/agents" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Управление локальными и удалёнными субагентами.</p>
+          <div class="command-sub">
+            <h4>Подкоманды:</h4>
+            <ul>
+              <li><code>list</code> — Показывает все обнаруженные агенты, включая встроенные, локальные и удалённые.</li>
+              <li><code>reload</code> (alias: <code>refresh</code>) — Повторно сканирует директории агентов (<code>~/.gemini/agents</code> и <code>.gemini/agents</code>) и перезагружает реестр.</li>
+              <li><code>enable <agent-name></code> — Включает конкретного субагента.</li>
+              <li><code>disable <agent-name></code> — Отключает конкретного субагента.</li>
+              <li><code>config</code> — Открывает диалог настройки для указанного агента (модель, температура, лимиты).</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="auth" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/auth</code>
+            <button class="copy-btn" data-command="/auth" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Открывает диалог изменения метода аутентификации.</p>
+        </div>
+      </section>
+
+      <section id="bug" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/bug</code>
+            <button class="copy-btn" data-command="/bug" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Создать обращение о проблеме в Gemini CLI. По умолчанию обращение создаётся в GitHub-репозитории. Текст после <code>/bug</code> становится заголовком обращения.</p>
+        </div>
+      </section>
+
+      <section id="chat" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/chat</code>
+            <button class="copy-btn" data-command="/chat" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Псевдоним для <code>/resume</code>. Обе команды открывают браузер сессий и подкоманды чекпоинтов.</p>
+          <div class="command-sub">
+            <h4>Подкоманды:</h4>
+            <ul>
+              <li><code>debug</code> — Экспортирует последний API-запрос как JSON.</li>
+              <li><code>delete <tag></code> — Удаляет сохранённый чекпоинт.</li>
+              <li><code>list</code> — Показывает доступные теги для ручных чекпоинтов.</li>
+              <li><code>resume <tag></code> — Восстанавливает сессию из сохранённого чекпоинта.</li>
+              <li><code>save <tag></code> — Сохраняет текущую беседу с указанным тегом.</li>
+              <li><code>share [filename]</code> — Экспортирует беседу в Markdown или JSON.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="clear" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/clear</code>
+            <button class="copy-btn" data-command="/clear" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Очищает экран терминала, включая видимую историю сессии. Сочетание клавиш: <kbd>Ctrl+L</kbd>.</p>
+        </div>
+      </section>
+
+      <section id="commands" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/commands</code>
+            <button class="copy-btn" data-command="/commands" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Управление пользовательскими слеш-командами из <code>.toml</code> файлов.</p>
+          <div class="command-sub">
+            <h4>Подкоманды:</h4>
+            <ul>
+              <li><code>reload</code> — Перезагружает определения команд без перезапуска CLI.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="compress" class="commandSection">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/compress</code>
+            <button class="copy-btn" data-command="/compress" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Заменяет весь контекст чата кратким содержанием. Экономит токены, сохраняя общую суть беседы.</p>
+        </div>
+      </section>
+
+      <section id="copy" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/copy</code>
+            <button class="copy-btn" data-command="/copy" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Копирует последний вывод Gemini CLI в буфер обмена.</p>
+        </div>
+      </section>
+
+      <section id="directory" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/directory</code> (или <code>/dir</code>)
+            <button class="copy-btn" data-command="/directory" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Управление директориями рабочего пространства.</p>
+          <div class="command-sub">
+            <h4>Подкоманды:</h4>
+            <ul>
+              <li><code>add <path></code> — Добавить директорию в рабочее пространство.</li>
+              <li><code>show</code> — Показать все добавленные директории.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="docs" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/docs</code>
+            <button class="copy-btn" data-command="/docs" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Открыть документацию Gemini CLI в браузере.</p>
+        </div>
+      </section>
+
+      <section id="editor" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/editor</code>
+            <button class="copy-btn" data-command="/editor" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Открыть диалог выбора поддерживаемых редакторов.</p>
+        </div>
+      </section>
+
+      <section id="extensions" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/extensions</code>
+            <button class="copy-btn" data-command="/extensions" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Управление расширениями.</p>
+          <div class="command-sub">
+            <h4>Подкоманды:</h4>
+            <ul>
+              <li><code>config</code> — Настройки расширений.</li>
+              <li><code>disable/enable</code> — Отключить/включить расширение.</li>
+              <li><code>install</code> — Установить расширение из git или локального пути.</li>
+              <li><code>link</code> — Привязать расширение из локального пути.</li>
+              <li><code>list</code> — Список активных расширений.</li>
+              <li><code>update</code> — Обновить расширения.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="help" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/help</code> (или <code>/?</code>)
+            <button class="copy-btn" data-command="/help" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Отобразить справку по Gemini CLI, включая доступные команды и их использование.</p>
+        </div>
+      </section>
+
+      <section id="hooks" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/hooks</code>
+            <button class="copy-btn" data-command="/hooks" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Управление хуками для перехвата и кастомизации поведения CLI.</p>
+          <div class="command-sub">
+            <h4>Подкоманды:</h4>
+            <ul>
+              <li><code>list</code> — Показать все хуки с их статусом.</li>
+              <li><code>enable/disable <name></code> — Включить/отключить хук.</li>
+              <li><code>enable-all/disable-all</code> — Включить/отключить все хуки.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="ide" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/ide</code>
+            <button class="copy-btn" data-command="/ide" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Управление интеграцией с IDE.</p>
+          <div class="command-sub">
+            <h4>Подкоманды:</h4>
+            <ul>
+              <li><code>status</code> — Проверить статус интеграции.</li>
+              <li><code>enable/disable</code> — Включить/отключить.</li>
+              <li><code>install</code> — Установить необходимый компаньон.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="init" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/init</code>
+            <button class="copy-btn" data-command="/init" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Анализирует текущую директорию и генерирует контекстный файл <code>GEMINI.md</code>.</p>
+        </div>
+      </section>
+
+      <section id="mcp" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/mcp</code>
+            <button class="copy-btn" data-command="/mcp" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Управление серверами Model Context Protocol (MCP).</p>
+          <div class="command-sub">
+            <h4>Подкоманды:</h4>
+            <ul>
+              <li><code>list/ls</code> — Список серверов и инструментов.</li>
+              <li><code>auth <server></code> — Аутентификация с OAuth-сервером.</li>
+              <li><code>desc</code> — Список с описаниями.</li>
+              <li><code>schema</code> — Список со схемами.</li>
+              <li><code>enable/disable</code> — Включить/отключить сервер.</li>
+              <li><code>reload</code> — Перезагрузить все серверы.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="memory" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/memory</code>
+            <button class="copy-btn" data-command="/memory" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Управление инструкционным контекстом (иерархическая память из <code>GEMINI.md</code>).</p>
+          <div class="command-sub">
+            <h4>Подкоманды:</h4>
+            <ul>
+              <li><code>add <text></code> — Добавить текст в память.</li>
+              <li><code>list</code> — Показать файлы <code>GEMINI.md</code>.</li>
+              <li><code>refresh</code> — Перезагрузить память из всех файлов.</li>
+              <li><code>show</code> — Показать полное содержимое памяти.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="model" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/model</code>
+            <button class="copy-btn" data-command="/model" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Управление конфигурацией модели.</p>
+          <div class="command-sub">
+            <h4>Подкоманды:</h4>
+            <ul>
+              <li><code>manage</code> — Открыть диалог настройки модели.</li>
+              <li><code>set <name> [--persist]</code> — Установить модель.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="permissions" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/permissions</code>
+            <button class="copy-btn" data-command="/permissions" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Управление настройками доверия к папкам.</p>
+          <div class="command-sub">
+            <h4>Подкоманды:</h4>
+            <ul>
+              <li><code>trust [<directory>]</code> — Управление доверием к директориям.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="plan" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/plan</code>
+            <button class="copy-btn" data-command="/plan" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Переключиться в режим планирования (только чтение).</p>
+          <div class="command-sub">
+            <h4>Подкоманды:</h4>
+            <ul>
+              <li><code>copy</code> — Копировать текущий план в буфер обмена.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="policies" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/policies</code>
+            <button class="copy-btn" data-command="/policies" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Управление политиками.</p>
+          <div class="command-sub">
+            <h4>Подкоманды:</h4>
+            <ul>
+              <li><code>list</code> — Список всех активных политик по режимам.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="privacy" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/privacy</code>
+            <button class="copy-btn" data-command="/privacy" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Показать уведомление о конфиденциальности и настройку сбора данных.</p>
+        </div>
+      </section>
+
+      <section id="quit" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/quit</code> (или <code>/exit</code>)
+            <button class="copy-btn" data-command="/quit" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Выйти из Gemini CLI.</p>
+        </div>
+      </section>
+
+      <section id="restore" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/restore</code>
+            <button class="copy-btn" data-command="/restore" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Восстанавливает файлы проекта до состояния перед выполнением инструмента. Без ID покажет доступные чекпоинты.</p>
+        </div>
+      </section>
+
+      <section id="rewind" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/rewind</code>
+            <button class="copy-btn" data-command="/rewind" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Навигация назад по истории беседы. Сочетание: <kbd>Esc</kbd> дважды. Позволяет отменить изменения и вернуть состояние чата.</p>
+        </div>
+      </section>
+
+      <section id="resume" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/resume</code>
+            <button class="copy-btn" data-command="/resume" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Просмотр и восстановление предыдущих сессий, управление чекпоинтами.</p>
+          <div class="command-sub">
+            <h4>Функции:</h4>
+            <ul>
+              <li><code>list</code> — Список доступных чекпоинтов.</li>
+              <li><code>save <tag></code> — Сохранить текущую беседу.</li>
+              <li><code>resume <tag></code> — Восстановить сессию.</li>
+              <li><code>delete <tag></code> — Удалить чекпоинт.</li>
+              <li><code>share [filename]</code> — Экспорт беседы.</li>
+              <li><code>debug</code> — Экспорт последнего API-запроса.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="settings" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/settings</code>
+            <button class="copy-btn" data-command="/settings" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Открыть редактор настроек Gemini CLI.</p>
+        </div>
+      </section>
+
+      <section id="shells" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/shells</code> (или <code>/bashes</code>)
+            <button class="copy-btn" data-command="/shells" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Переключить вид фоновых оболочек для управления длительными процессами.</p>
+        </div>
+      </section>
+
+      <section id="setup-github" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/setup-github</code>
+            <button class="copy-btn" data-command="/setup-github" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Настроить GitHub Actions для обработки проблем и ревью PR с помощью Gemini.</p>
+        </div>
+      </section>
+
+      <section id="skills" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/skills</code>
+            <button class="copy-btn" data-command="/skills" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Управление навыками агента (Agent Skills).</p>
+          <div class="command-sub">
+            <h4>Подкоманды:</h4>
+            <ul>
+              <li><code>list</code> — Список всех навыков.</li>
+              <li><code>enable/disable <name></code> — Включить/отключить навык.</li>
+              <li><code>reload</code> — Обновить список навыков.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="stats" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/stats</code>
+            <button class="copy-btn" data-command="/stats" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Подробная статистика текущей сессии.</p>
+          <div class="command-sub">
+            <h4>Подкоманды:</h4>
+            <ul>
+              <li><code>session</code> — Статистика сессии.</li>
+              <li><code>model</code> — Использование модели.</li>
+              <li><code>tools</code> — Использование инструментов.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="terminal-setup" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/terminal-setup</code>
+            <button class="copy-btn" data-command="/terminal-setup" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Настройка горячих клавиш терминала для многострочного ввода (VS Code, Cursor, Windsurf).</p>
+        </div>
+      </section>
+
+      <section id="theme" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/theme</code>
+            <button class="copy-btn" data-command="/theme" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Открыть диалог смены визуальной темы.</p>
+        </div>
+      </section>
+
+      <section id="tools" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/tools</code>
+            <button class="copy-btn" data-command="/tools" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Показать список доступных инструментов.</p>
+          <div class="command-sub">
+            <h4>Подкоманды:</h4>
+            <ul>
+              <li><code>desc/descriptions</code> — С описаниями.</li>
+              <li><code>nodesc/nodescriptions</code> — Без описаний.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="upgrade" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/upgrade</code>
+            <button class="copy-btn" data-command="/upgrade" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Открыть страницу обновления Gemini Code Assist в браузере.</p>
+        </div>
+      </section>
+
+      <section id="vim" class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">/vim</code>
+            <button class="copy-btn" data-command="/vim" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Переключить режим vim. Поддерживает навигацию и редактирование в стилях NORMAL и INSERT.</p>
+        </div>
+      </section>
+
+      <!-- Custom Commands -->
+      <section class="section">
+        <h3>Пользовательские команды</h3>
+        <p>Пользовательские команды позволяют создавать персональные ярлыки для часто используемых промптов. Подробнее в документации по пользовательским командам.</p>
+      </section>
+
+      <!-- Input Shortcuts -->
+      <section id="input-shortcuts" class="section">
+        <h2>Горячие клавиши ввода</h2>
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">Alt+Z / Cmd+Z</code>
+          </div>
+          <p class="command-desc">Отменить последнее действие в поле ввода.</p>
+        </div>
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">Shift+Alt+Z / Shift+Cmd+Z</code>
+          </div>
+          <p class="command-desc">Повторить последнее отменённое действие.</p>
+        </div>
+      </section>
+
+      <!-- At Commands -->
+      <section id="at-commands" class="section">
+        <h2>Ат-команды (<code>@</code>)</h2>
+        <p>Используются для включения содержимого файлов или директорий в ваш промпт.</p>
+      </section>
+
+      <section class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">@<путь_к_файлу_или_директории></code>
+            <button class="copy-btn" data-command="@path/to/file" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Вставляет содержимое указанного файла или файлов в текущий промпт.</p>
+          <div class="command-sub">
+            <h4>Примеры:</h4>
+            <ul>
+              <li><code>@path/to/your/file.txt Объясни этот текст.</code></li>
+              <li><code>@src/my_project/ Кратко опиши код в этой директории.</code></li>
+              <li><code>О чём этот файл? @README.md</code></li>
+            </ul>
+          </div>
+          <div class="command-sub">
+            <h4>Особенности:</h4>
+            <ul>
+              <li>По умолчанию игнорируются файлы из <code>.gitignore</code> (<code>node_modules/</code>, <code>dist/</code>, <code>.env</code>, <code>.git/</code>).</li>
+              <li>Пробелы в путях экранируются обратным слэшем.</li>
+              <li>Предназначено для текстовых файлов.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">@</code> (одиночный символ)
+          </div>
+          <p class="command-desc">Если ввести одиночный <code>@</code>, запрос передаётся модели как есть. Полезно, если вы говорите <em>о</em> символе <code>@</code>.</p>
+        </div>
+      </section>
+
+      <!-- Shell Commands -->
+      <section id="shell-commands" class="section">
+        <h2>Шел-команды (<code>!</code>)</h2>
+        <p>Префикс <code>!</code> позволяет взаимодействовать с системной оболочкой.</p>
+      </section>
+
+      <section class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">!<команда_оболочки></code>
+            <button class="copy-btn" data-command="!ls -la" title="Копировать команду">📋</button>
+          </div>
+          <p class="command-desc">Выполняет команду через <code>bash</code> (Linux/macOS) или <code>powershell.exe</code> (Windows).</p>
+          <div class="command-sub">
+            <h4>Примеры:</h4>
+            <ul>
+              <li><code>!ls -la</code></li>
+              <li><code>!git status</code></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">!</code> (переключатель режима)
+          </div>
+          <p class="command-desc">Одиночный <code>!</code> переключает режим оболочки. В этом режиме текст интерпретируется как команда оболочки.</p>
+        </div>
+      </section>
+
+      <section class="command-section">
+        <div class="command-card">
+          <div class="command-header">
+            <code class="command-name">Переменная окружения</code>
+          </div>
+          <p class="command-desc">При выполнении команд через <code>!</code> устанавливается переменная окружения <code>GEMINI_CLI=1</code>, что позволяет скриптам определять запуск из Gemini CLI.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
